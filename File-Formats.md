@@ -41,6 +41,9 @@ The file is a space delimited text file.  There are three line formats
 1 | a for allocation
 2 | inventory id
 3 | order id
+4 | order location in inventory length
+5 | order location in inventory width
+6 | order location in inventory height
 
 ## cut
 
@@ -87,16 +90,14 @@ The remainder of cut levels are discarded and added to the wasted volume.
 ## Example
 
 ```
-a i1 o1
-a i1 o1:2
-a i1 o1:3
-a i1 o1:4
-c i1 H 200 200
-c i1 W 300 0
-c i1 L 500 0
-c i1 L 1000 0
-i 1050 600 20 1 i1
-w 6000000
+a 4614 46 0 0 0
+a 4614 46:2 5 0 0
+a 4614 46:3 0 2 0
+a 4614 46:4 5 2 0
+c 4614 W 2 0
+c 4614 L 5 0
+c 4614 W 4 0
+i 10 5 0 1 4614
 ```
 
 Note o1:2 means the second copy of the item specified with ID of o1 and a demand count of 2 or more.
