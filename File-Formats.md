@@ -51,7 +51,7 @@ The file is a space delimited text file.  There are three line formats
 |---|---|
 1 | c for cut
 2 | inventory id
-3 | L,W or H dimension orthogonal to cut<br> L is greatest dimension, H is least dimension
+3 | L,W or H dimension orthogonal to cut plane<br> L is greatest dimension, H is least dimension
 4 | location along orthogonal dimension
 5 | location along H dimension
 
