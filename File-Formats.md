@@ -44,6 +44,7 @@ The file is a space delimited text file.  There are three line formats
 4 | order location in inventory length
 5 | order location in inventory width
 6 | order location in inventory height
+7 | 1 if order rotated to fit, 0 otherwise
 
 ## cut
 
